@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-rent-vs-buy-used-roi-breakeven-calc"
+version = "1.0.0"
+description = "Zero-dependency Python rental vs buy-new vs 48-pt pre-owned ROI breakeven & utilization sensitivity calculator for Unitree event, lab, and patrol fleets"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }]
+keywords = ["unitree", "unitree-g1", "unitree-r1", "unitree-go2", "unitree-b2", "roi-calculator", "rent-vs-buy", "used-robot-inspection", "tco", "python"]
+
+[project.scripts]
+unitree-roi-calc = "unitree_roi_calc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

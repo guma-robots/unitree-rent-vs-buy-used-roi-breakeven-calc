@@ -1,0 +1,19 @@
+{
+  "scenario_id": "g1_event_fleet_roi_pass_example",
+  "platform": "g1",
+  "fleet_qty": 3,
+  "intended_use": "stage_choreography",
+  "zone_class": "general_indoor",
+  "horizon_years": 3,
+  "annual_active_days_per_unit": 45,
+  "sensitivity_days_list": [10, 25, 45, 75, 120],
+  "pricing_mode": "user_quote",
+  "rental_day_rate_usd": 500.0,
+  "new_capex_per_unit_usd": 20000.0,
+  "preowned_48pt_capex_per_unit_usd": 14000.0,
+  "annual_maint_new_per_unit_usd": 500.0,
+  "annual_maint_used_per_unit_usd": 1000.0,
+  "salvage_pct_new": 35.0,
+  "salvage_pct_used": 25.0,
+  "preowned_48pt_inspected": true
+}

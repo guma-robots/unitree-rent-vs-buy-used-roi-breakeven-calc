@@ -1,0 +1,15 @@
+{
+  "scenario_id": "invalid_h2_dance_b2_ip67_reject",
+  "platform": "h2",
+  "fleet_qty": 2,
+  "intended_use": "stage_choreography",
+  "zone_class": "zone_1",
+  "horizon_years": 3,
+  "annual_active_days_per_unit": 40,
+  "sensitivity_days_list": [15, 40, 90],
+  "pricing_mode": "custom_quote_only",
+  "rental_day_rate_usd": null,
+  "new_capex_per_unit_usd": null,
+  "preowned_48pt_capex_per_unit_usd": null,
+  "preowned_48pt_inspected": false
+}
