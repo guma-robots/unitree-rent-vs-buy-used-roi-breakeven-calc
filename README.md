@@ -1,5 +1,11 @@
 # unitree-rent-vs-buy-used-roi-breakeven-calc
 
+<!-- JIFUBAO_TOP_DESK:START -->
+> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-rent-vs-buy-used-roi-breakeven-calc) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-rent-vs-buy-used-roi-breakeven-calc) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-rent-vs-buy-used-roi-breakeven-calc) — live Shanghai bench-test video & battery health logs
+> **Custom Enterprise Dev & Shanghai Tech Tour**: [**Fleet TCO, Used Inspection & Custom Dev**](https://www.lllrobots.com/cases.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-rent-vs-buy-used-roi-breakeven-calc) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-rent-vs-buy-used-roi-breakeven-calc)
+<!-- JIFUBAO_TOP_DESK:END -->
+
 **Zero-dependency Python 3.9+ rental vs buy-new vs 48-point inspected pre-owned ROI breakeven and utilization sensitivity calculator for Unitree event agencies, university labs, and patrol operators.**
 
 [中文说明 (README_zh.md)](README_zh.md) · [Bilingual ROI Rules](https://guma-robots.github.io/unitree-rent-vs-buy-used-roi-breakeven-calc/) · [GitHub Pages Guide](docs/ROI_BREAKEVEN_GATES_ZH_EN.md) · [GUMA Robots](https://www.lllrobots.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-rent-vs-buy-used-roi-breakeven-calc) · [JiFuBao Pre-Owned 48-Pt Units](https://robotandpet.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-rent-vs-buy-used-roi-breakeven-calc)
